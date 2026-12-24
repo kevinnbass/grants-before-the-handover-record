@@ -1,0 +1,48 @@
+{
+ "sha256": "a1c9b56d77bafaf64b8083eed116eea76b3624e465ff9955509ac6f9b5ee0295",
+ "document": "NTD, December 9, 2024",
+ "box": [
+  30,
+  82,
+  4446,
+  423
+ ],
+ "words": "“The President has directed us to keep up this pace and obligate as much funding as possible before the end of the term,",
+ "marked_words": "obligate as much funding as possible before the end of the term,",
+ "marks": [
+  [
+   3647,
+   2,
+   4374,
+   138
+  ],
+  [
+   40,
+   202,
+   3458,
+   338
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4416,
+   141
+  ],
+  [
+   0,
+   200,
+   3466,
+   341
+  ]
+ ],
+ "row_words": [
+  "“The President has directed us to keep up this pace and obligate as",
+  "much funding as possible before the end of the term,"
+ ],
+ "address": "https://www.ntd.com/white-house-chief-of-staff-outlines-bidens-priorities-for-final-42-days-in-office_1033607.html",
+ "page_sha256": "134f2fc05ae4653da5b60461e69823697d3a8406fc210457acd75863a0676633",
+ "seen": "2026-12-23T13:29:37Z",
+ "how": "one paragraph at a width of 580 pixels"
+}

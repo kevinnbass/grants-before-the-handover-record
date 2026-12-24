@@ -1,0 +1,69 @@
+{
+ "card": {
+  "title": [
+   "Biden's last eleven weeks:",
+   "$52 billion in new grants"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "New project grants and cooperative agreements of all departments, by the government's own spending site. A",
+   "grant is new when its first entry falls into these weeks. Most of the $52 billion had been announced before the",
+   "election. The largest grant, for a train tunnel in Baltimore, was picked in November 2023. The numbers for 2008",
+   "to 2011 can't be compared."
+  ]
+ },
+ "picture": {
+  "kind": "winters",
+  "table": "years",
+  "tables": [
+   "years"
+  ],
+  "high": 3700,
+  "title_size": 170,
+  "own": "2024/25",
+  "color": "#31736b",
+  "said_under": "New federal grants signed from November 5 to January 19, in billions of dollars",
+  "unit": "billions of dollars",
+  "number": "$52 billion",
+  "said": [
+   "signed after the 2024 election.",
+   "In the same weeks a year earlier:"
+  ],
+  "before": "$8 billion",
+  "note": [
+   "2021/22",
+   [
+    "mostly",
+    "pandemic",
+    "money"
+   ]
+  ],
+  "presidents": [
+   [
+    0,
+    4,
+    "Obama"
+   ],
+   [
+    5,
+    8,
+    "Trump"
+   ],
+   [
+    9,
+    12,
+    "Biden"
+   ],
+   [
+    13,
+    13,
+    "Trump"
+   ]
+  ],
+  "print": [
+   "The White House chief of staff to the staff, December 9, 2024,",
+   "on the money from Biden's big spending laws, printed by NTD:"
+  ]
+ }
+}
