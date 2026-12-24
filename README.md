@@ -6,6 +6,7 @@ Between an election and an inauguration there are about eleven weeks. The old ad
 
 ![Fourteen bars, one for each winter from 2012/13 to 2025/26, with the new grants signed from November 5 to January 19, and the one of 2024/25 far above the others](figures/new_grants_of_the_whole_government_after_three_elections/CARD.png)
 
+- [After the election of 2024 the Energy Department signed 500 new grants in 76 days, for $15.1 billion. After the election of 2020 it was 36, for $41 million](figures/energy_department_grants_after_the_election_four_handovers/) · Four handovers and all eighteen winters since 2008, every one of the 500 grants with its day, what had been announced before the election (most of it) and what was picked only after it, and which ones the department later put on its lists of grants to end.
 - [In the eleven weeks after the 2024 election the government signed $52 billion in new grants. In the same weeks a year earlier it was $8 billion](figures/new_grants_of_the_whole_government_after_three_elections/) · Fourteen winters by one rule, by department and year, how much of it had been announced before the election (most of it), what was announced only after it, and what the White House said to its staff that December.
 
 ## The records

@@ -1,0 +1,833 @@
+{
+ "card": {
+  "every": [
+   {
+    "own": true,
+    "says": "",
+    "usd": 23353450.0,
+    "winter": "2008/09"
+   },
+   {
+    "own": false,
+    "says": "5.0",
+    "usd": 5024528624.0,
+    "winter": "2009/10"
+   },
+   {
+    "own": false,
+    "says": "1.3",
+    "usd": 1347833963.0,
+    "winter": "2010/11"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 86339739.0,
+    "winter": "2011/12"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 79016876.0,
+    "winter": "2012/13"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 84674953.0,
+    "winter": "2013/14"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 100760103.0,
+    "winter": "2014/15"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 114574722.0,
+    "winter": "2015/16"
+   },
+   {
+    "own": true,
+    "says": "",
+    "usd": 177284699.0,
+    "winter": "2016/17"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 62944637.81,
+    "winter": "2017/18"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 42422746.31,
+    "winter": "2018/19"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 140967748.39,
+    "winter": "2019/20"
+   },
+   {
+    "own": true,
+    "says": "",
+    "usd": 40587709.0,
+    "winter": "2020/21"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 103994852.0,
+    "winter": "2021/22"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 49582035.88,
+    "winter": "2022/23"
+   },
+   {
+    "own": false,
+    "says": "0.3",
+    "usd": 314601148.0,
+    "winter": "2023/24"
+   },
+   {
+    "own": true,
+    "says": "15.1",
+    "usd": 15065303106.5,
+    "winter": "2024/25"
+   },
+   {
+    "own": false,
+    "says": "",
+    "usd": 34921470.0,
+    "winter": "2025/26"
+   }
+  ],
+  "foot": [
+   "More than 80 percent of the $15.1 billion had been announced before the election.",
+   "Congress had given the department far more money than it used to have, and an",
+   "administration may sign until its last day. Counted are new project grants and",
+   "cooperative agreements, by the day of the first signature, from Election Day to",
+   "January 19. Grants by formula, contracts and more money on older grants aren’t in",
+   "it. Nearly all of 2010/11 is one entry for a wind farm. Source: USAspending.gov."
+  ],
+  "four": [
+   {
+    "grants": "33 grants",
+    "name": "Bush to Obama",
+    "says": "$23 million",
+    "usd": 23353450.0,
+    "winter": "2008/09"
+   },
+   {
+    "grants": "135 grants",
+    "name": "Obama to Trump",
+    "says": "$177 million",
+    "usd": 177284699.0,
+    "winter": "2016/17"
+   },
+   {
+    "grants": "36 grants",
+    "name": "Trump to Biden",
+    "says": "$41 million",
+    "usd": 40587709.0,
+    "winter": "2020/21"
+   },
+   {
+    "grants": "500 grants",
+    "name": "Biden to Trump",
+    "says": "$15.1 billion",
+    "usd": 15065303106.5,
+    "winter": "2024/25"
+   }
+  ],
+  "high": 3300,
+  "kind": "handovers",
+  "notes": {
+   "2009/10": [
+    "the stimulus law’s money"
+   ]
+  },
+  "over": "The same weeks in every winter since 2008, in billions of dollars",
+  "title": [
+   "After the 2020 election: $41 million.",
+   "After the 2024 election: $15.1 billion."
+  ],
+  "title_size": 136,
+  "under": "",
+  "what": "New grants the Energy Department signed between Election Day and the inauguration"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2343,
+    254
+   ],
+   "text": "After the 2020 election: $41 million."
+  },
+  {
+   "box": [
+    130,
+    288,
+    2371,
+    417
+   ],
+   "text": "After the 2024 election: $15.1 billion."
+  },
+  {
+   "box": [
+    130,
+    3115,
+    2545,
+    3185
+   ],
+   "text": "it. Nearly all of 2010/11 is one entry for a wind farm. Source: USAspending.gov."
+  },
+  {
+   "box": [
+    130,
+    3021,
+    2675,
+    3089
+   ],
+   "text": "January 19. Grants by formula, contracts and more money on older grants aren’t in"
+  },
+  {
+   "box": [
+    130,
+    2928,
+    2551,
+    2995
+   ],
+   "text": "cooperative agreements, by the day of the first signature, from Election Day to"
+  },
+  {
+   "box": [
+    130,
+    2834,
+    2513,
+    2902
+   ],
+   "text": "administration may sign until its last day. Counted are new project grants and"
+  },
+  {
+   "box": [
+    130,
+    2740,
+    2640,
+    2808
+   ],
+   "text": "Congress had given the department far more money than it used to have, and an"
+  },
+  {
+   "box": [
+    130,
+    2639,
+    2666,
+    2714
+   ],
+   "text": "More than 80 percent of the $15.1 billion had been announced before the election."
+  },
+  {
+   "box": [
+    130,
+    487,
+    2369,
+    543
+   ],
+   "text": "New grants the Energy Department signed between Election Day and the inauguration"
+  },
+  {
+   "box": [
+    130,
+    601,
+    638,
+    656
+   ],
+   "text": "Bush to Obama"
+  },
+  {
+   "box": [
+    130,
+    675,
+    340,
+    723
+   ],
+   "text": "2008/09"
+  },
+  {
+   "box": [
+    940,
+    612,
+    1499,
+    705
+   ],
+   "text": "$23 million"
+  },
+  {
+   "box": [
+    1535,
+    650,
+    1768,
+    705
+   ],
+   "text": "33 grants"
+  },
+  {
+   "box": [
+    130,
+    777,
+    685,
+    844
+   ],
+   "text": "Obama to Trump"
+  },
+  {
+   "box": [
+    130,
+    851,
+    309,
+    899
+   ],
+   "text": "2016/17"
+  },
+  {
+   "box": [
+    959,
+    788,
+    1583,
+    881
+   ],
+   "text": "$177 million"
+  },
+  {
+   "box": [
+    1619,
+    826,
+    1871,
+    881
+   ],
+   "text": "135 grants"
+  },
+  {
+   "box": [
+    130,
+    953,
+    635,
+    1020
+   ],
+   "text": "Trump to Biden"
+  },
+  {
+   "box": [
+    130,
+    1027,
+    324,
+    1075
+   ],
+   "text": "2020/21"
+  },
+  {
+   "box": [
+    941,
+    964,
+    1500,
+    1057
+   ],
+   "text": "$41 million"
+  },
+  {
+   "box": [
+    1536,
+    1002,
+    1768,
+    1057
+   ],
+   "text": "36 grants"
+  },
+  {
+   "box": [
+    130,
+    1129,
+    635,
+    1196
+   ],
+   "text": "Biden to Trump"
+  },
+  {
+   "box": [
+    130,
+    1203,
+    335,
+    1251
+   ],
+   "text": "2024/25"
+  },
+  {
+   "box": [
+    946,
+    1129,
+    1750,
+    1249
+   ],
+   "text": "$15.1 billion"
+  },
+  {
+   "box": [
+    2529,
+    1164,
+    2834,
+    1224
+   ],
+   "text": "500 grants"
+  },
+  {
+   "box": [
+    130,
+    1369,
+    1891,
+    1425
+   ],
+   "text": "The same weeks in every winter since 2008, in billions of dollars"
+  },
+  {
+   "box": [
+    131,
+    2361,
+    253,
+    2398
+   ],
+   "text": "08/09"
+  },
+  {
+   "box": [
+    294,
+    2361,
+    399,
+    2398
+   ],
+   "text": "09/10"
+  },
+  {
+   "box": [
+    295,
+    1993,
+    398,
+    2044
+   ],
+   "text": "$5.0"
+  },
+  {
+   "box": [
+    430,
+    2067,
+    971,
+    2114
+   ],
+   "text": "the stimulus law’s money"
+  },
+  {
+   "box": [
+    457,
+    2361,
+    542,
+    2398
+   ],
+   "text": "10/11"
+  },
+  {
+   "box": [
+    454,
+    2193,
+    547,
+    2244
+   ],
+   "text": "$1.3"
+  },
+  {
+   "box": [
+    613,
+    2361,
+    696,
+    2398
+   ],
+   "text": "11/12"
+  },
+  {
+   "box": [
+    762,
+    2361,
+    855,
+    2398
+   ],
+   "text": "12/13"
+  },
+  {
+   "box": [
+    913,
+    2361,
+    1008,
+    2398
+   ],
+   "text": "13/14"
+  },
+  {
+   "box": [
+    1068,
+    2361,
+    1162,
+    2398
+   ],
+   "text": "14/15"
+  },
+  {
+   "box": [
+    1223,
+    2361,
+    1316,
+    2398
+   ],
+   "text": "15/16"
+  },
+  {
+   "box": [
+    1374,
+    2361,
+    1471,
+    2398
+   ],
+   "text": "16/17"
+  },
+  {
+   "box": [
+    1532,
+    2361,
+    1622,
+    2398
+   ],
+   "text": "17/18"
+  },
+  {
+   "box": [
+    1684,
+    2361,
+    1777,
+    2398
+   ],
+   "text": "18/19"
+  },
+  {
+   "box": [
+    1834,
+    2361,
+    1937,
+    2398
+   ],
+   "text": "19/20"
+  },
+  {
+   "box": [
+    1984,
+    2361,
+    2093,
+    2398
+   ],
+   "text": "20/21"
+  },
+  {
+   "box": [
+    2143,
+    2361,
+    2243,
+    2398
+   ],
+   "text": "21/22"
+  },
+  {
+   "box": [
+    2291,
+    2361,
+    2400,
+    2398
+   ],
+   "text": "22/23"
+  },
+  {
+   "box": [
+    2444,
+    2361,
+    2555,
+    2398
+   ],
+   "text": "23/24"
+  },
+  {
+   "box": [
+    2448,
+    2249,
+    2553,
+    2300
+   ],
+   "text": "$0.3"
+  },
+  {
+   "box": [
+    2595,
+    2361,
+    2713,
+    2398
+   ],
+   "text": "24/25"
+  },
+  {
+   "box": [
+    2598,
+    1446,
+    2710,
+    1497
+   ],
+   "text": "$15.1"
+  },
+  {
+   "box": [
+    2753,
+    2361,
+    2863,
+    2398
+   ],
+   "text": "25/26"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    910,
+    593,
+    914,
+    729
+   ],
+   "name": "the bar 2008/09",
+   "under": true
+  },
+  {
+   "box": [
+    910,
+    769,
+    933,
+    905
+   ],
+   "name": "the bar 2016/17",
+   "under": true
+  },
+  {
+   "box": [
+    910,
+    945,
+    915,
+    1081
+   ],
+   "name": "the bar 2020/21",
+   "under": true
+  },
+  {
+   "box": [
+    910,
+    1121,
+    2870,
+    1257
+   ],
+   "name": "the bar 2024/25",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2328,
+    254,
+    2331
+   ],
+   "name": "the winter 2008/09",
+   "under": true
+  },
+  {
+   "box": [
+    284,
+    2058,
+    408,
+    2331
+   ],
+   "name": "the winter 2009/10",
+   "under": true
+  },
+  {
+   "box": [
+    438,
+    2258,
+    562,
+    2331
+   ],
+   "name": "the winter 2010/11",
+   "under": true
+  },
+  {
+   "box": [
+    592,
+    2326,
+    716,
+    2331
+   ],
+   "name": "the winter 2011/12",
+   "under": true
+  },
+  {
+   "box": [
+    746,
+    2327,
+    870,
+    2331
+   ],
+   "name": "the winter 2012/13",
+   "under": true
+  },
+  {
+   "box": [
+    899,
+    2326,
+    1023,
+    2331
+   ],
+   "name": "the winter 2013/14",
+   "under": true
+  },
+  {
+   "box": [
+    1053,
+    2326,
+    1177,
+    2331
+   ],
+   "name": "the winter 2014/15",
+   "under": true
+  },
+  {
+   "box": [
+    1207,
+    2325,
+    1331,
+    2331
+   ],
+   "name": "the winter 2015/16",
+   "under": true
+  },
+  {
+   "box": [
+    1361,
+    2321,
+    1485,
+    2331
+   ],
+   "name": "the winter 2016/17",
+   "under": true
+  },
+  {
+   "box": [
+    1515,
+    2328,
+    1639,
+    2331
+   ],
+   "name": "the winter 2017/18",
+   "under": true
+  },
+  {
+   "box": [
+    1669,
+    2328,
+    1793,
+    2331
+   ],
+   "name": "the winter 2018/19",
+   "under": true
+  },
+  {
+   "box": [
+    1823,
+    2323,
+    1947,
+    2331
+   ],
+   "name": "the winter 2019/20",
+   "under": true
+  },
+  {
+   "box": [
+    1977,
+    2328,
+    2101,
+    2331
+   ],
+   "name": "the winter 2020/21",
+   "under": true
+  },
+  {
+   "box": [
+    2131,
+    2325,
+    2255,
+    2331
+   ],
+   "name": "the winter 2021/22",
+   "under": true
+  },
+  {
+   "box": [
+    2284,
+    2328,
+    2408,
+    2331
+   ],
+   "name": "the winter 2022/23",
+   "under": true
+  },
+  {
+   "box": [
+    2438,
+    2314,
+    2562,
+    2331
+   ],
+   "name": "the winter 2023/24",
+   "under": true
+  },
+  {
+   "box": [
+    2592,
+    1511,
+    2716,
+    2331
+   ],
+   "name": "the winter 2024/25",
+   "under": true
+  },
+  {
+   "box": [
+    2746,
+    2328,
+    2870,
+    2331
+   ],
+   "name": "the winter 2025/26",
+   "under": true
+  }
+ ],
+ "size": 1
+}

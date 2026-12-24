@@ -1,0 +1,53 @@
+{
+ "card": {
+  "title": [
+   "After the 2020 election: $41 million.",
+   "After the 2024 election: $15.1 billion."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "More than 80 percent of the $15.1 billion had been announced before the election.",
+   "Congress had given the department far more money than it used to have, and an",
+   "administration may sign until its last day. Counted are new project grants and",
+   "cooperative agreements, by the day of the first signature, from Election Day to",
+   "January 19. Grants by formula, contracts and more money on older grants aren't in",
+   "it. Nearly all of 2010/11 is one entry for a wind farm. Source: USAspending.gov."
+  ]
+ },
+ "picture": {
+  "kind": "handovers",
+  "table": "winters",
+  "tables": [
+   "winters"
+  ],
+  "high": 3300,
+  "title_size": 136,
+  "what": "New grants the Energy Department signed between Election Day and the inauguration",
+  "four": [
+   "2008/09",
+   "2016/17",
+   "2020/21",
+   "2024/25"
+  ],
+  "sums": [
+   "$23 million",
+   "$177 million",
+   "$41 million",
+   "$15.1 billion"
+  ],
+  "grants": [
+   "33 grants",
+   "135 grants",
+   "36 grants",
+   "500 grants"
+  ],
+  "over": "The same weeks in every winter since 2008, in billions of dollars",
+  "least": 300000000,
+  "notes": {
+   "2009/10": [
+    "the stimulus law's money"
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+id	words	file	what	where_used
+Q01	OFFICE OF MANUFACTURING AND ENERGY SUPPLY CHAINS (MESC)	data/office_grants.json	the funding office on the first entry of each grant	README.md
+Q02	announced $1.7 billion to support the conversion of 11 shuttered or at-risk auto manufacturing and assembly facilities across eight states	pages/energy_department_bulletin_july_11_2024.txt	the bulletin of July 11, 2024	README.md
+Q03	The selectees will negotiate for awards	pages/energy_department_bulletin_july_11_2024.txt	the bulletin of July 11, 2024	README.md
+Q04	working as fast as we can to finalize as much as we can	read at the address	CBT News, October 23, 2024, on her interview of October 22	README.md
+Q05	beneficially owned by the State-owned Assets Supervision and Administration Commission	read at the address	BAIC Motor, annual report 2025, printed page 161	README.md
+Q06	16 of the 24 projects	pages/energy_department_may_30_2025.txt	the notice of May 30, 2025	README.md
+Q07	26% were awarded between Election Day and Inauguration Day	pages/energy_department_october_1_2025.txt	the notice of October 1, 2025	README.md
+Q08	Since its inception in 2022	pages/energy_department_annual_report_page_22.txt	the annual report of the office for fiscal 2024, page 22 of the file	LIMITS.md

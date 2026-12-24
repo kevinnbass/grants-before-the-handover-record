@@ -1,0 +1,26 @@
+# What this page does not show
+
+- **That the grants were decided after the election.** At least 154 of the 500 had been announced before it. What came afterward was the signature.
+- **How much of the rest had been announced.** For 284 grants we did not look, or found no day. Among them are 29 for building codes. Nippon Dynawave stands among them too: the list of March 2024 names another company, International Paper, for the same work and the same sum.
+- **That every new grant is in the count.** It has the two kinds that the department chooses for itself, project grants and cooperative agreements. Grants by formula to states are not in it, nor are loans, contracts and more money on older grants.
+- **The one that is missing among the 500.** The office for factories signed 69. One of them, for Kentucky, with $6,001,534, is a grant by formula in the file. So the table of the whole department has 68.
+- **When there is no election.** For those winters we took the day on which Election Day would fall, the Tuesday after the first Monday in November.
+- **Where the older years come from.** The files for October 2007 to September 2022 are copies of the site's yearly files that were saved earlier in 2026. Those for 2008, 2009, 2010 and 2024 were compared with new ones of December 23, 2026: the same entries and the same sums. The sums of all entries for each year were compared with those of the site: equal, see [tables/years.tsv](tables/years.tsv).
+- **That a grant on a list of ended grants is gone.** The lists are of May and October 2025, published by members of Congress. They have no grant numbers. A grant was counted when its name and its sum both stand on a list, for California with $630,000,000. Others may be on them under another name or sum.
+- **Since when the office for factories exists.** The department's own annual report says: "Since its inception in 2022" ([report](https://www.energy.gov/sites/default/files/2024-12/MESC_FY24_Annual_Report_web.pdf)).
+- **That no other office signed for the six.** The number of the round, DE-FOA-0002678, stands on 15 grants in the files, all of this office. About a quarter of all entries have no such number. We also searched the six names.
+- **Why it took until after the election.** Grants of this kind are negotiated after the announcement, and that takes months. The Energy Secretary said in October 2024, in public, that they were hurrying.
+- **That anything about it was unlawful.** Congress gave the money in the infrastructure law of 2021 and the Inflation Reduction Act of 2022, and an administration may sign until its last day.
+- **That the grants were a secret.** Of the grants of the office for factories, 50 of the 69 were announced before the election, 17 on November 22, 2024.
+- **Old grants that the office took over.** It also pays for 41 grants that began before October 2022, nearly all of them for universities that advise small factories. They got $16,792,349 more from October 2022 to the election, $10,471,675 in the weeks after it and $9,566,529 since. They are in [data/older_grants.tsv](data/older_grants.tsv) and not in the counts above.
+- **What the office is called today.** Its successor is named Critical Minerals and Energy Innovation. Four of these grants carry the new name now. If the successor numbers new grants in another way, they would not be here after September 26, 2026.
+- **Loans.** The large loans of those weeks, which were discussed in the Senate in May 2025, are not here.
+- **That all are for factories.** Some are for states and counties, for old batteries or for advice to small companies.
+- **That the companies got the money.** The table shows what was signed for. The site's payments can lag behind.
+- **That foreign companies were favored.** The largest of these grants is for General Motors. The table of the owners shows who holds shares, and nothing else.
+- **What becomes of the grants now.** On lists of October 2025 many of them stood as grants to be ended. The site has no entry that says so. Four of the 69 stand at zero.
+- **When Mercedes-Benz Vans and Paccar were picked.** We have no paper with the day.
+- **That the site's own search shows them all.** It left out 16 of these grants when we asked it by number. This list is from the government's complete files of the whole department, 44,226 entries from October 3, 2022, to September 26, 2026, and was checked by asking the site for each number from DE-MS0000001 to DE-MS0000180.
+- **The states in the car plant program.** Five states have $49,999,997 from it, picked on November 22, 2024. They are among the 69 and not in the table of the ten.
+- **That every name on a list is the name on the grant.** Some differ. Urbix on the list is ALLIED GRAPHITE INC. on the grant, with the same town and nearly the same sum. Staples is USR PARENT INC in Framingham, Massachusetts, for recycling points in its stores. Boston Metal is BOSTON ELECTROMETALLURGICAL CORPORATION, and Form Energy is FORM FACTORY 1, LLC. Both names of each grant are in [tables/the_69.tsv](tables/the_69.tsv).
+- **That the sums stay as they are.** They stood so on December 22 and 23, 2026.
